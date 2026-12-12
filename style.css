@@ -106,3 +106,18 @@ blockquote cite { display: block; margin-top: .75rem; font-size: 1rem; font-styl
   border-top: 1px solid #e4ddd0;
 }
 .footer-small { font-style: italic; color: var(--accent); margin-top: .35rem; }
+
+.brand-logo {
+  height: 64px;
+  width: auto;
+  background: #fff;
+  border-radius: .75rem;
+  padding: .35rem .6rem;
+}
+.footer-links { margin-top: .75rem; }
+.footer-links a { color: var(--teal-dark); }
+.legal { max-width: 760px; margin: 0 auto; padding: 3rem 1.5rem; }
+.legal h1 { color: var(--teal-dark); margin-bottom: 1.25rem; }
+.legal h2 { color: var(--teal-dark); margin: 1.75rem 0 .5rem; font-size: 1.25rem; }
+.legal p { margin-bottom: .9rem; }
+.legal .back { display: inline-block; margin-bottom: 1.5rem; color: var(--teal-dark); }
